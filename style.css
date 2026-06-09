@@ -1,0 +1,169 @@
+/* Khởi tạo cấu hình chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f1; /* Màu nền xám xanh dịu mắt */
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Chế độ Dark Mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+body.dark-mode .card {
+    background-color: #1e1e1e;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+body.dark-mode footer {
+    background-color: #1a1a1a;
+    color: #777;
+}
+
+/* Header */
+header {
+    background-color: #2e7d32; /* Màu xanh lá chủ đạo theo sơ đồ gốc */
+    color: white;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-title h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.header-title p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+header button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 25px;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+header button:hover {
+    background: white;
+    color: #2e7d32;
+}
+
+/* Bố cục lưới Responsive */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Thẻ thông tin (Card) */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    padding: 20px;
+    color: white;
+}
+
+/* Đổi màu tiêu đề từng nhóm công nghệ dựa trên sơ đồ của bạn */
+.mobile-color {
+    background-color: #388e3c;
+}
+
+.vcs-color {
+    background-color: #1b5e20;
+}
+
+.card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.intro {
+    font-style: italic;
+    font-size: 15px;
+    border-left: 4px solid #81c784;
+    padding-left: 10px;
+}
+
+.concept-item {
+    background-color: #f9f9f9;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+body.dark-mode .concept-item {
+    background-color: #2a2a2a;
+}
+
+.tech-list h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.tech-list ul {
+    list-style-type: none;
+}
+
+.tech-list li {
+    margin-bottom: 12px;
+    font-size: 14px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.tech-list li::before {
+    content: "•";
+    color: #388e3c;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e0e0e0;
+    color: #555;
+    font-size: 13px;
+    margin-top: auto;
+}
